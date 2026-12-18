@@ -7,13 +7,19 @@
     "test": "jest",
     "start": "lite-server"
   },
-  "keywords": ["web-components", "state-management", "custom-elements"],
+  "keywords": [
+    "web-components",
+    "state-management",
+    "custom-elements"
+  ],
   "author": "Zach Shallbetter",
   "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.24.0",
     "@babel/preset-env": "^7.24.0",
     "babel-jest": "^29.7.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
     "jsdom": "^18.0.0",
     "lite-server": "^2.6.1"
   }
