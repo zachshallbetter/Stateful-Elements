@@ -227,7 +227,8 @@ element.removeState('active');
 
 ## Verifying
 
-`npm install` then `npm test` runs `jest` against `test/index.test.js`. As of this writing the test run does not work: `jest` is not declared in `package.json`, and with Jest installed the suite fails with `HTMLDivElement is not defined` because no browser-like test environment is configured. The tests have not been confirmed to pass.
+`npm install` then `npm test` runs the Jest suite in jsdom. The suite creates the registered
+customized `div` and checks state reads, updates and watcher notifications.
 
 ## Status and limitations
 
