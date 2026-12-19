@@ -1,6 +1,8 @@
 # Stateful DOM Elements Library
 
-The Stateful (DOM) Elements Library is a small, early-stage JavaScript library that keeps state on a DOM element. It defines a `StatefulElement` custom element (a customized built-in `div`) that stores a private state object, exposes methods to set, merge, group and read that state, and notifies listeners registered with `watchState` when `setState` runs. State changes do not update the DOM: nothing re-renders, and the internal `ElementManager.updateUI` only records values in an internal `Map`. The library is three source files with no build step.
+**Keep state on a DOM element and subscribe to changes.** This early JavaScript library provides a custom element with methods to read, set, merge, and group state.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## Installation
 
