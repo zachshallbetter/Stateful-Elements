@@ -9,11 +9,8 @@ npm install
 npm test
 ```
 
-`npm test` runs `jest`. As of this writing it does not work: `jest` is not listed in `devDependencies`,
-so the script fails with `jest: command not found`, and with Jest installed the suite stops on
-`HTMLDivElement is not defined` because no browser-like test environment is configured. Fixing that
-is a welcome contribution. Until it is fixed, check a change by loading `src/StatefulElement.js` in a
-browser that supports customized built-in elements (Safari does not), as the README describes.
+The Jest suite runs in jsdom. For browser behavior changes, also load `src/StatefulElement.js`
+in a browser that supports customized built-in elements, as described in the README.
 
 The repository has no CI workflow.
 
